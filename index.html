@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blackwater Maritime Archive — Safe Harbour</title>
+  <meta name="description" content="Safe Harbour: the working home page of the Dead Frequency 404 haunted radio receiver. Follow a broken link to meet the night operator." />
+  <meta name="theme-color" content="#10090c" />
+  <meta name="color-scheme" content="dark" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2310090c'/%3E%3Cpath d='M8 34h10l5-14 8 28 7-22 4 8h14' fill='none' stroke='%239dff7a' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body class="home-body">
+  <main class="container home-card">
+    <header class="station-header">
+      <span class="badge-live">● HARBOUR BEACON ACTIVE</span>
+      <span class="freq-tag">CH 01 // SAFE HARBOUR</span>
+    </header>
+
+    <h1 class="title">Blackwater Maritime &amp; Signal Archive</h1>
+    <p class="subtitle">
+      You have reached safe waters. Primary coastal transmissions, lunar weather logs, and harbour charts are archived here.
+    </p>
+
+    <section class="card-grid" aria-label="Archive routes: try the broken links to reach the 404 receiver">
+      <a href="/" class="route-card">
+        <strong>01 / Harbour Control (/)</strong>
+        <span>Active coastal beacon status and safe anchorage coordinates (HTTP 200 OK).</span>
+      </a>
+      <a href="/weather/moon" class="route-card">
+        <strong>02 / Shallow Broken Link (/weather/moon)</strong>
+        <span>Trigger a real HTTP 404 transmission on a single missing route.</span>
+      </a>
+      <a href="/sector/harbour/vanished-log" class="route-card">
+        <strong>03 / Nested Broken Link (/sector/harbour/vanished-log)</strong>
+        <span>Verify that deep nested missing routes also return HTTP 404.</span>
+      </a>
+      <a href="/abaut" class="route-card">
+        <strong>04 / Mistyped URL (/abaut)</strong>
+        <span>A typo that the receiver recognises and helps you recover from.</span>
+      </a>
+    </section>
+
+    <footer class="footer-note">
+      <p>Built for <strong>404 Hackathon</strong> — World: <em>Haunted (The Last Transmission)</em>.</p>
+    </footer>
+  </main>
+  <script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("/sw.js").catch(() => {});
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 — Signal Lost | Dead Frequency 404</title>
+  <meta name="description" content="A missing page at Blackwater Harbour. Tune the haunted coastal receiver, uncover the last transmission, and find your way safely home." />
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#10090c" />
+  <meta name="color-scheme" content="dark" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2310090c'/%3E%3Cpath d='M8 34h10l5-14 8 28 7-22 4 8h14' fill='none' stroke='%239dff7a' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <a href="#lost-heading" class="skip-link" data-i18n="skip">Skip to main message</a>
+
+  <main id="main-receiver" class="container receiver-shell">
+    <header class="top-bar">
+      <div class="status-cluster">
+        <span class="rec-dot" aria-hidden="true"></span>
+        <span class="status-code" data-i18n="status">HTTP 404 // SIGNAL NOT FOUND</span>
+      </div>
+
+      <div class="top-controls">
+        <label for="lang-select" class="sr-only" data-i18n="languageLabel">Language</label>
+        <select id="lang-select" class="ctrl-btn">
+          <option value="en" lang="en">EN · English</option>
+          <option value="hi" lang="hi">हिन्दी</option>
+          <option value="es" lang="es">ES · Español</option>
+        </select>
+
+        <button id="audio-toggle" type="button" class="ctrl-btn">
+          <span id="audio-icon" aria-hidden="true">🔇</span>
+          <span id="audio-label">Play static</span>
+        </button>
+
+        <a href="/" class="home-escape-btn" id="top-home-btn" data-i18n="topHome">← Return Home</a>
+      </div>
+    </header>
+
+    <section class="lost-notice" aria-labelledby="lost-heading">
+      <p class="eyebrow" data-i18n="eyebrow">BLACKWATER COASTAL RECEIVER · CH 04</p>
+      <h1 id="lost-heading" class="main-heading" tabindex="-1" data-i18n="heading">This frequency went silent.</h1>
+      <p id="human-explanation" class="explanation">
+        <span data-i18n="explainPre">Nothing lives at</span>
+        <code id="missing-path">/unknown</code>
+        <span data-i18n="explainPost">— the page was moved, deleted or mistyped. Nothing is wrong on your side. Head back to the harbour below, or tune the receiver and see what the night operator left behind.</span>
+      </p>
+
+      <div id="smart-suggestion" class="suggestion-box" hidden>
+        <span class="suggestion-label" data-i18n="suggestion">SIGNAL TRACE DETECTED:</span>
+        <a id="suggestion-link" href="/">Did you mean Safe Harbour (/)?</a>
+      </div>
+
+      <div class="primary-actions">
+        <a href="/" class="btn-primary" id="main-home-btn" data-i18n="home">Return to Safe Harbour (Home)</a>
+        <button type="button" id="back-btn" class="btn-secondary" data-i18n="back">← Previous Port</button>
+      </div>
+
+      <noscript>
+        <p class="explanation">JavaScript is switched off, so the receiver cannot warm up — but the way home still works: <a href="/">Return to Safe Harbour</a>.</p>
+      </noscript>
+    </section>
+
+    <section class="tuner-deck" aria-labelledby="tuner-heading">
+      <div class="tuner-header">
+        <h2 id="tuner-heading" class="section-label" data-i18n="tuner">MANUAL FREQUENCY RECEIVER</h2>
+        <div class="readout-box">
+          <span id="freq-display" class="freq-value">40.4</span>
+          <span class="freq-unit">MHz</span>
+          <span id="signal-lock-badge" class="lock-badge">LOCKED</span>
+        </div>
+      </div>
+
+      <div class="scope-frame">
+        <canvas id="waveform-canvas" width="760" height="130" role="img" data-i18n-aria="scopeLabel" aria-label="Animated radio signal waveform monitor"></canvas>
+        <div class="scope-overlay">
+          <span id="visit-counter-tag">VISIT #1 LOGGED</span>
+          <span id="offline-indicator" hidden data-i18n="offline">OFFLINE CACHE MODE</span>
+        </div>
+      </div>
+
+      <div class="dial-controls">
+        <button type="button" id="tune-down" class="step-btn" data-i18n-aria="stepDown" aria-label="Decrease frequency by 0.2 MHz">− 0.2</button>
+        <div class="slider-wrap">
+          <label for="freq-slider" class="sr-only" data-i18n="sliderLabel">Tune radio frequency between 38.0 and 44.0 MHz</label>
+          <input type="range" id="freq-slider" min="38.0" max="44.0" step="0.1" value="40.4" aria-describedby="frequency-help" />
+          <p id="frequency-help" class="sr-only" data-i18n="sliderHelp">Use the arrow keys to tune from 38 to 44 megahertz. Try 40.4 and 39.2, and keep sweeping — something else is hiding in the static.</p>
+          <div class="scale-ticks" aria-hidden="true">
+            <span>38.0</span>
+            <span>39.2<i> [FOG]</i></span>
+            <span class="highlight-tick">40.4<i> [404]</i></span>
+            <span>42.8<i> [?]</i></span>
+            <span>44.0</span>
+          </div>
+        </div>
+        <button type="button" id="tune-up" class="step-btn" data-i18n-aria="stepUp" aria-label="Increase frequency by 0.2 MHz">+ 0.2</button>
+      </div>
+
+      <div class="preset-row" role="group" data-i18n-aria="knownFreqs" aria-label="Known frequencies">
+        <button type="button" class="preset-chip" data-freq="40.4" data-i18n="preset404">40.4 MHz · Final Broadcast</button>
+        <button type="button" class="preset-chip" data-freq="39.2" data-i18n="preset392">39.2 MHz · Lighthouse Log</button>
+        <button type="button" class="preset-chip" id="preset-secret" data-freq="42.8" data-i18n="preset428" hidden>42.8 MHz · Hidden Signal</button>
+      </div>
+
+      <article class="transcript-box">
+        <div class="transcript-meta">
+          <span id="transcript-source">SOURCE: NIGHT OPERATOR · 23:59 UTC</span>
+          <span id="transcript-integrity">CLARITY: 100%</span>
+        </div>
+        <p id="transcript-text" class="transcript-body" tabindex="0">
+          <span id="transcript-visual">"If anyone is still scanning 40.4 MHz... the harbour lights went out an hour ago. Do not follow broken links into the fog. Take the northern bearing back to Home while the beacon still holds."</span>
+          <span id="transcript-clean" class="sr-only"></span>
+        </p>
+        <p id="secret-morse" class="morse-line" hidden></p>
+
+        <aside id="return-ticket" class="ticket" hidden>
+          <p class="ticket-kicker" data-i18n="ticketKicker">RETURN TICKET · Nº 404</p>
+          <p class="ticket-route">
+            <span data-i18n="ticketFrom">FROM</span> <code id="ticket-from">/unknown</code>
+            <span data-i18n="ticketTo">TO</span> <strong data-i18n="ticketHarbour">Safe Harbour (/)</strong>
+          </p>
+          <a href="/" class="btn-primary" data-i18n="ticketBtn">Redeem ticket and go home</a>
+        </aside>
+      </article>
+
+      <p id="sr-status" class="sr-only" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="guestbook-deck" aria-labelledby="guestbook-heading">
+      <div class="tuner-header">
+        <h2 id="guestbook-heading" class="section-label" data-i18n="guestbook">LOGBOOK OF THE LOST</h2>
+        <span class="tiny-hint" data-i18n="hint">Leave a signal note for the next traveller · Saved on this device only</span>
+      </div>
+
+      <form id="guestbook-form" class="guestbook-form">
+        <label for="guest-note" class="sr-only" data-i18n="noteLabel">Your message for lost visitors</label>
+        <input type="text" id="guest-note" maxlength="90" data-i18n-placeholder="notePlaceholder" placeholder="Leave a note for the next traveller..." required />
+        <button type="submit" class="btn-stamp" id="guestbook-submit" data-i18n="stamp">Stamp Log</button>
+      </form>
+
+      <p id="guestbook-status" class="sr-only" role="status" aria-live="polite"></p>
+      <ul id="guestbook-list" class="guestbook-list" data-i18n-aria="listLabel" aria-label="Recent lost visitor logs"></ul>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
