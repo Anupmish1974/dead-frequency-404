@@ -2,7 +2,7 @@
 
 **404 Hackathon · World: Haunted — "The Last Transmission"**
 
-> Live site: `https://YOUR-DOMAIN.vercel.app` &nbsp;·&nbsp; Try a broken link: `/weather/moon` or `/sector/harbour/vanished-log`
+> > Live site: `https://dead-frequency-404.vercel.app` &nbsp;·&nbsp; Try a broken link: `/weather/moon` or `/sector/harbour/vanished-log`
 
 ## Project story
 A mistyped URL becomes the last frequency of **Blackwater Harbour**, an abandoned coastal radio station. The visitor gets the night operator's receiver: sweep the dial, recover fragments of the final broadcast (the operator even reads the visitor's missing URL out loud as a vessel that never answered the roll call), and find the hidden **42.8 MHz** channel, which prints a *Return Ticket* addressed from the visitor's lost route to Safe Harbour. Someone who ignores the dial entirely still gets a plain-language explanation and a Home button above the fold.
