@@ -2,12 +2,12 @@
 
 **404 Hackathon · World: Haunted — "The Last Transmission"**
 
-> > Live site: `https://dead-frequency-404.vercel.app` &nbsp;·&nbsp; Try a broken link: `/weather/moon` or `/sector/harbour/vanished-log`
+> Live site: `https://dead-frequency-404.vercel.app` &nbsp;·&nbsp; Try a broken link: `/weather/moon` or `/sector/harbour/vanished-log`
 
 ## Project story
 A mistyped URL becomes the last frequency of **Blackwater Harbour**, an abandoned coastal radio station. The visitor gets the night operator's receiver: sweep the dial, recover fragments of the final broadcast (the operator even reads the visitor's missing URL out loud as a vessel that never answered the roll call), and find the hidden **42.8 MHz** channel, which prints a *Return Ticket* addressed from the visitor's lost route to Safe Harbour. Someone who ignores the dial entirely still gets a plain-language explanation and a Home button above the fold.
 
-Built by our team during the 24-hour sprint (29–30 Nov 2026) with plain HTML, CSS and JavaScript. No framework, no build step, no external requests.
+Built solo during the 24-hour sprint (29–30 Nov 2026) with plain HTML, CSS and JavaScript. No framework, no build step, no external requests.
 
 ## What the visitor gets
 | Feature | Details |
@@ -55,9 +55,9 @@ Vercel serves the root `404.html` with a real 404 status for unknown routes. **D
 
 ## Verify the 404 (run against the deployed URL)
 ```bash
-curl -I https://YOUR-DOMAIN.vercel.app/this-route-does-not-exist   # expect 404
-curl -I https://YOUR-DOMAIN.vercel.app/deep/nested/missing         # expect 404
-curl -I https://YOUR-DOMAIN.vercel.app/                            # expect 200
+curl -I https://dead-frequency-404.vercel.app/this-route-does-not-exist   # expect 404
+curl -I https://dead-frequency-404.vercel.app/deep/nested/missing         # expect 404
+curl -I https://dead-frequency-404.vercel.app/                            # expect 200
 ```
 In Chrome DevTools → Network → **Doc** filter, hard reload a shallow and a nested missing URL and confirm the document status is 404. Then open Home from a fresh tab with no history.
 
@@ -69,4 +69,4 @@ If a browser shows an old version while testing, open DevTools → Application �
 - **ChatGPT (OpenAI)** — code review and refinements (storage safety, audio fallback, service worker, styling, language controls, docs).
 - **Claude (Anthropic)** — final audit and fixes: offline asset caching, screen-reader announcements, translated broadcasts, contrast and small-text fixes, reduced-motion redraw, secret-channel reveal and Return Ticket, README.
 
-Every design decision was reviewed by the team. No external images, fonts, audio files, or third-party libraries are used. All audio is generated in the browser with the Web Audio API, and the waveform is drawn on a `<canvas>`.
+I reviewed and tested every change myself. No external images, fonts, audio files, or third-party libraries are used. All audio is generated in the browser with the Web Audio API, and the waveform is drawn on a `<canvas>`.
